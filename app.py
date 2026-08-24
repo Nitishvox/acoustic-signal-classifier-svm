@@ -34,11 +34,6 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-st.markdown(
-    '<meta name="google-site-verification" content="gPorlsrx8el--Z-OHVGm1GLVqVfCmx2-4o3TL9yFdyw" />',
-    unsafe_allow_html=True
-)
-
 # Custom CSS Theme
 inject_custom_css()
 
