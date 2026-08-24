@@ -7,6 +7,8 @@ An enterprise-grade, interactive Streamlit machine learning application for high
 ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-1.3%2B-orange)
 ![ONNX](https://img.shields.io/badge/ONNX-Runtime-green)
 
+**Live App:** https://acoustic-signal-classifier-svm.streamlit.app/
+
 ---
 
 ## 📌 Project Overview
