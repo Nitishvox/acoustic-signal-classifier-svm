@@ -5,6 +5,7 @@ Production-grade UI/UX with persistent status bars, metric cards, diagnostics, a
 import numpy as np
 import pandas as pd
 import streamlit as st
+import streamlit.components.v1 as components
 
 # Configuration & Components
 from config.settings import (
@@ -32,6 +33,18 @@ st.set_page_config(
     page_icon=APP_ICON,
     layout="wide",
     initial_sidebar_state="expanded"
+)
+
+components.html(
+    """
+    <script>
+        var meta = document.createElement('meta');
+        meta.name = "google-site-verification";
+        meta.content = "GY4syDbDZErZSQS0JKr2m3oWIxKyGCmtaaJueAB-opw";
+        window.parent.document.getElementsByTagName('head')[0].appendChild(meta);
+    </script>
+    """,
+    height=0,
 )
 
 # Custom CSS Theme
