@@ -40,7 +40,7 @@ components.html(
     <script>
         var meta = document.createElement('meta');
         meta.name = "google-site-verification";
-        meta.content = "GY4syDbDZErZSQS0JKr2m3oWIxKyGCmtaaJueAB-opw";
+        meta.content = "gPorlsrx8el--Z-OHVGm1GLVqVfCmx2-4o3TL9yFdyw";
         window.parent.document.getElementsByTagName('head')[0].appendChild(meta);
     </script>
     """,
