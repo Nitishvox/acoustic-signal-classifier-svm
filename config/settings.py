@@ -4,7 +4,7 @@ Centralized Configuration Settings for Sonar Vision ML Engine.
 import os
 
 # Project Information
-APP_TITLE = "Sonar Vision ML Engine"
+APP_TITLE = "Sonar Vision | Sonar Signal Classifier"
 APP_ICON = "⚓"
 APP_VERSION = "v1.0-Baseline"
 

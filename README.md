@@ -1,6 +1,6 @@
-# ⚓ Sonar Vision ML Engine
+# ⚓ Sonar Vision: Sonar Signal Classifier for Mines vs. Rocks
 
-An enterprise-grade, interactive Streamlit machine learning application for high-precision sonar frequency signal classification (**Mines** vs. **Rocks**).
+An interactive Streamlit machine learning app for sonar signal classification using a PCA and RBF SVM pipeline. Classify Connectionist Bench sonar signals as **Mines** or **Rocks** with scikit-learn or ONNX Runtime.
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.30%2B-red)
@@ -8,6 +8,8 @@ An enterprise-grade, interactive Streamlit machine learning application for high
 ![ONNX](https://img.shields.io/badge/ONNX-Runtime-green)
 
 **Live App:** https://acoustic-signal-classifier-svm.streamlit.app/
+
+**GitHub Repository:** https://github.com/Nitishvox/acoustic-signal-classifier-svm
 
 ---
 
